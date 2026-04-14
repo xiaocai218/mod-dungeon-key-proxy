@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+
+CONF_DIR="$AC_PATH_CONF"
+
+if [ -d "$CONF_DIR" ]; then
+    cp -n "$MOD_DUNGEON_KEY_PROXY_ROOT/conf/mod_dungeon_key_proxy.conf.dist" "$CONF_DIR/mod_dungeon_key_proxy.conf.dist"
+fi
+
+DB_WORLD_CUSTOM_PATHS+=(
+    "$MOD_DUNGEON_KEY_PROXY_ROOT/data/sql/db-world/"
+)

@@ -1,0 +1,19 @@
+[worldserver]
+
+###################################################################################################
+# mod-dungeon-key-proxy
+###################################################################################################
+
+#    DungeonKeyProxy.Enable
+#        Description: Enable or disable shared-key door opening for configured dungeon doors.
+#        Default:     1 - (Enabled)
+#                     0 - (Disabled)
+
+DungeonKeyProxy.Enable = 1
+
+#    DungeonKeyProxy.Debug
+#        Description: Enable debug logs.
+#        Default:     0 - (Disabled)
+#                     1 - (Enabled)
+
+DungeonKeyProxy.Debug = 0
